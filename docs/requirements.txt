@@ -1,4 +1,5 @@
-sphinx>=7
+# Sphinx 9.1 requires Python 3.12; docs CI still uses 3.11.
+sphinx~=9.0.4
 furo
 myst-parser
 # docutils<0.18
